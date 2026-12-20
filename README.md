@@ -10,17 +10,11 @@ This project was created following The Odin Project. This [link](https://www.the
 HTML
 
 ## References
-Reference for Teriyaki Sauce
+Reference for Teriyaki Sauce: https://www.daringgourmet.com/homemade-teriyaki-sauce/
 
-    - https://www.daringgourmet.com/homemade-teriyaki-sauce/
-
-Reference for Queso
-
-    - https://www.allrecipes.com/recipe/84980/mexican-white-cheese-dipsauce/
+Reference for Queso: https://www.allrecipes.com/recipe/84980/mexican-white-cheese-dipsauce/
 
 
-Reference for Alfredo Sauce
-
-    - https://thesaltymarshmallow.com/best-homemade-alfredo-sauce/
+Reference for Alfredo Sauce: https://thesaltymarshmallow.com/best-homemade-alfredo-sauce/
 
 
