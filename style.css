@@ -1,0 +1,25 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color:wheat;
+}
+
+header {
+    background-color: beige;
+    padding: 2px;
+}
+
+header h1 {
+    text-align: center;
+}
+
+.content {
+    padding: 2px;
+}
+
+li a {
+    text-decoration: none;
+}
