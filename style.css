@@ -20,6 +20,20 @@ header h1 {
     padding: 2px;
 }
 
-li a {
-    text-decoration: none;
+a {
+    color: black;
+}
+
+.card {
+    border: 1px solid black;
+}
+
+.card h2 {
+    text-decoration: underline;
+}
+
+.content img {
+    display: block;
+    width: 200px;
+    margin: auto;
 }
