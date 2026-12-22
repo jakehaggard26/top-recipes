@@ -5,6 +5,7 @@
 body {
     margin: 0;
     background-color:wheat;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
 
 header {
@@ -35,5 +36,10 @@ a {
 .content img {
     display: block;
     width: 200px;
-    margin: auto;
+    height: 200px;
+    margin: 8px auto;
+}
+
+footer {
+    text-align: center;
 }
