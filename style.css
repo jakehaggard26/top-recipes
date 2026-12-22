@@ -1,0 +1,45 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color:wheat;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+header {
+    background-color: beige;
+    padding: 2px;
+}
+
+header h1 {
+    text-align: center;
+}
+
+.content {
+    padding: 2px;
+}
+
+a {
+    color: black;
+}
+
+.card {
+    border: 1px solid black;
+}
+
+.card h2 {
+    text-decoration: underline;
+}
+
+.content img {
+    display: block;
+    width: 200px;
+    height: 200px;
+    margin: 8px auto;
+}
+
+footer {
+    text-align: center;
+}
